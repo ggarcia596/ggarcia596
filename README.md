@@ -1,20 +1,23 @@
-# Hola, soy ggarcia596
+# 👋 Hola, soy ggarcia596
 
-Estudio **Administración de Sistemas Informáticos en Red (ASIX)**. Me interesan la administración de sistemas, las redes y la automatización de tareas.
+**🎓 Estudiante de ASIX** · 🖥️ Sistemas · 🌐 Redes · ⚙️ Automatización
 
-Mi objetivo es empezar a trabajar en administración de sistemas y redes. Durante el ciclo estoy aprendiendo a configurar equipos, comprobar su conectividad y documentar cómo recuperar datos cuando falla algo.
+Estudio **Administración de Sistemas Informáticos en Red (ASIX)**. Durante el ciclo estoy aprendiendo a configurar equipos, comprobar su conectividad y documentar cómo recuperar datos cuando falla algo.
 
-## Conocimientos y tecnologías
+> [!NOTE]
+> **Mi objetivo profesional** es empezar a trabajar en administración de sistemas y redes.
+
+## 🧰 Conocimientos y tecnologías
 
 | Área | Herramientas que estoy utilizando |
 | --- | --- |
-| Sistemas y virtualización | Windows 11, Ubuntu y VirtualBox |
-| Redes | Cisco Packet Tracer, direccionamiento IPv4 e IPv6 y pruebas con ping |
-| Automatización y copias de seguridad | Bash, PowerShell, cron, Robocopy, rsync y tar |
-| Lenguajes de marcas y documentación | HTML, CSS, Markdown y Visual Studio Code |
+| 🖥️ **Sistemas y virtualización** | Windows 11 · Ubuntu · VirtualBox |
+| 🌐 **Redes** | Cisco Packet Tracer · IPv4 e IPv6 · `ping` |
+| 💾 **Automatización y copias** | Bash · PowerShell · `cron` · Robocopy · `rsync` · `tar` |
+| 📝 **Web y documentación** | HTML · CSS · Markdown · Visual Studio Code |
 
-## Prácticas de ASIX
+## 🧪 Prácticas de ASIX
 
-- **Redes:** configuración de interfaces IPv4 e IPv6 y pruebas de conectividad en Packet Tracer.
-- **Sistemas:** copias de seguridad y restauración selectiva de archivos en Windows y Ubuntu.
-- **Web:** creación de páginas con HTML y CSS, y documentación en Markdown.
+- 🌐 **Redes.** Configuración de interfaces IPv4 e IPv6 y pruebas de conectividad en Packet Tracer.
+- 💾 **Sistemas.** Copias de seguridad y restauración selectiva de archivos en Windows y Ubuntu.
+- 🎨 **Web.** Creación de páginas con HTML y CSS, y documentación en Markdown.
