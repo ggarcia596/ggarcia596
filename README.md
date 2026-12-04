@@ -1,4 +1,4 @@
-# 👋 Hola, soy ggarcia596
+# 👋 Hola, soy Giuseppe Garcia Austeneche
 
 **🎓 Estudiante de ASIX** · 🖥️ Sistemas · 🌐 Redes · ⚙️ Automatización
 
